@@ -1464,3 +1464,230 @@ for (let i = PRODUCTS.length - 1; i >= 0; i--) {
         }
     });
 }
+// ДОПОЛНИТЕЛЬНЫЙ КАТАЛОГ SILHOUETTE
+
+{
+    const newClothes = [
+
+        // РУБАШКИ И БЛУЗЫ
+
+        ["top", "Блуза с V-вырезом", "Katy Pretty", "Голубой", 4933,
+        "mp002xw1n6wb/clothes-katypretty-bluza/",
+        "MP002XW1N6WB_35158744_1_v2_2x.jpg", "ps", "phr", "012"],
+
+        ["top", "Рубашка в полоску", "Annen", "Голубой", 4599,
+        "mp002xw1l6cw/clothes-annen-rubashka/",
+        "MP002XW1L6CW_33260011_1_v2_2x.jpg", "ps", "iro", "023"],
+
+        ["top", "Бежевая рубашка", "Снежная Королева", "Бежевый", 2540,
+        "mp002xw1elgb/clothes-snezhnayakoroleva-rubashka/",
+        "MP002XW1ELGB_32776141_1_v1_2x.jpg", "pa", "pr", "013"],
+
+        ["top", "Рубашка оверсайз в клетку", "Trendy Truth", "Бежевый", 4690,
+        "mp002xw1nzqp/clothes-trendytruth-rubashka/",
+        "MP002XW1NZQP_38206487_1_v3_2x.jpg", "pa", "pro", "023"],
+
+        ["top", "Хлопковая рубашка", "SELA", "Бежевый", 2599,
+        "mp002xw1emee/clothes-sela-rubashka/",
+        "MP002XW1EMEE_32088041_1_v2_2x.jpg", "pa", "iro", "0123"],
+
+        ["top", "Свободная белая блуза", "Lime", "Белый", 3999,
+        "mp002xw1iz03/clothes-lime-bluza/",
+        "MP002XW1IZ03_27955285_1_v2_2x.jpg", "sw", "pro", "023"],
+
+        ["top", "Блуза в полоску", "IDOL", "Белый", 8990,
+        "mp002xw1oiw9/clothes-idol-bluza/",
+        "MP002XW1OIW9_38247366_1_v2_2x.jpg", "sw", "pro", "013"],
+
+
+        // КАРДИГАНЫ И ДЖЕМПЕРЫ
+
+        ["top", "Ажурный кардиган", "Top Top", "Светло-розовый", 6990,
+        "mp002xw1drsg/clothes-toptop-kardigan/",
+        "MP002XW1DRSG_31705629_1_v2_2x.jpg", "ps", "phr", "023"],
+
+        ["top", "Укороченный кардиган", "Magliera", "Розовый", 9900,
+        "mp002xw1nnce/clothes-magliera-kardigan/",
+        "MP002XW1NNCE_38093938_1_v2_2x.jpg", "ps", "phr", "023"],
+
+        ["top", "Джемпер с объёмными рукавами", "Calliope", "Бежевый", 2799,
+        "mp002xw1q7cj/clothes-calliope-dzhemper/",
+        "MP002XW1Q7CJ_40232954_1_v2_2x.jpg", "pa", "phr", "023"],
+
+        ["top", "Бежевый джемпер", "Suara Femme", "Бежевый", 7000,
+        "mp002xw1p6gy/clothes-suarafemme-dzhemper/",
+        "MP002XW1P6GY_38802789_1_v2_2x.jpg", "pa", "pr", "023"],
+
+        ["top", "Удлинённый джемпер с кружевом", "Katy Pretty", "Бежевый", 6650,
+        "mp002xw1qoyf/clothes-katypretty-dzhemper/",
+        "MP002XW1QOYF_42193577_1_v2_2x.jpg", "pa", "iro", "023"],
+
+        ["top", "Джемпер с V-вырезом", "Calliope", "Голубой", 3999,
+        "mp002xw1q7c3/clothes-calliope-dzhemper/",
+        "MP002XW1Q7C3_40233036_1_v2_2x.jpg", "ps", "ihro", "0123"],
+
+        ["top", "Джемпер с цветочным декором", "AS&TA", "Голубой", 7390,
+        "mp002xw1p4ck/clothes-asta-dzhemper/",
+        "MP002XW1P4CK_39481979_1_v2_2x.jpg", "ps", "phr", "023"],
+
+
+        // БРЮКИ, ДЖИНСЫ И ЮБКИ
+
+        ["bottom", "Широкие прямые брюки", "Леди Каприз", "Бежевый", 7900,
+        "mp002xw1qtp7/clothes-ledikapriz-bryuki/",
+        "MP002XW1QTP7_40808972_1_v5_2x.jpg", "pa", "pihro", "0123"],
+
+        ["bottom", "Джинсы с высокой посадкой", "Sandrine", "Голубой", 2659,
+        "mp002xw1dqrc/clothes-sandrine-dzhinsy/",
+        "MP002XW1DQRC_31583729_1_v3_2x.jpg", "ps", "phr", "023"],
+
+        ["bottom", "Юбка миди А-силуэта", "Top Top", "Коричневый", 7990,
+        "mp002xw1epio/clothes-toptop-yubka/",
+        "MP002XW1EPIO_32305153_1_v2_2x.jpg", "a", "pihr", "0123"],
+
+        ["bottom", "Чёрные прямые брюки", "Снежная Королева", "Чёрный", 3950,
+        "mp002xw1mu3w/clothes-snezhnayakoroleva-bryuki/",
+        "MP002XW1MU3W_36682790_1_v1_2x.jpg", "w", "pihro", "0123"],
+
+        ["bottom", "Костюмные широкие брюки", "Muted", "Серый", 5778,
+        "mp002xw0vqc2/clothes-muted-bryuki/",
+        "MP002XW0VQC2_30114478_1_v3_2x.jpg", "sw", "ihr", "013"],
+
+        ["bottom", "Широкие чёрные брюки", "Muted", "Чёрный", 7590,
+        "mp002xw0vqc5/clothes-muted-bryuki/",
+        "MP002XW0VQC5_30114497_1_v3_2x.jpg", "w", "ihr", "013"],
+
+        ["bottom", "Прямые бежевые джинсы", "Brusnika", "Бежевый", 8000,
+        "xd001xw0675f/clothes-brusnika-dzhinsy/",
+        "XD001XW0675F_38191257_1_v2_2x.jpg", "pa", "pihro", "023"],
+
+        ["bottom", "Прямые джинсы с высокой посадкой", "Emka", "Тёмно-синий", 13990,
+        "mp002xw0g5xx/clothes-emka-dzhinsy/",
+        "MP002XW0G5XX_28711444_1_v2_2x.jpg", "sw", "pihro", "023"],
+
+
+        // ЖАКЕТЫ И ЖИЛЕТЫ
+
+        ["jacket", "Двубортный жакет", "ПодругаДруга", "Пыльная роза", 9990,
+        "mp002xw1nqsi/clothes-podrugadruga-zhaket/",
+        "MP002XW1NQSI_37858570_1_v2_2x.jpg", "s", "pr", "013"],
+
+        ["jacket", "Свободный однобортный жакет", "Rozhkova", "Серый", 23500,
+        "mp002xw1nqn6/clothes-rozhkova-zhaket/",
+        "MP002XW1NQN6_37674514_1_v2.jpg", "sw", "pro", "013"],
+
+        ["jacket", "Удлинённый жилет с поясом", "Junberg", "Бежевый", 6340,
+        "mp002xw1qadv/clothes-junberg-zhilet/",
+        "MP002XW1QADV_39925998_1_v2_2x.jpg", "pa", "ihro", "013"],
+
+        ["jacket", "Коричневый жакет", "Re Reserved", "Коричневый", 2399,
+        "mp002xw0u214/clothes-rereserved-zhaket/",
+        "MP002XW0U214_29369437_1_v1_2x.jpg", "a", "pr", "013"],
+
+        ["jacket", "Приталенный двубортный жакет", "Леди Каприз", "Коричневый", 11900,
+        "mp002xw1qrk6/clothes-ledikapriz-zhaket/",
+        "MP002XW1QRK6_40427332_1_v4_2x.jpg", "a", "phr", "013"],
+
+        ["jacket", "Жакет Amelie", "Mi55 i5", "Коричневый", 22900,
+        "mp002xw1pn1g/clothes-mi55i5-zhaket/",
+        "MP002XW1PN1G_39577266_1_v2_2x.jpg", "a", "pr", "013"],
+
+
+        // ПЛАТЬЯ
+
+        ["dress", "Вельветовое платье миди", "MissCora", "Зелёный", 5500,
+        "mp002xw0vll9/clothes-misscora-plate/",
+        "MP002XW0VLL9_30027088_1_v9_2x.jpg", "a", "ihro", "123"],
+
+        ["dress", "Платье с драпировкой", "Savage", "Зелёный", 1599,
+        "mp002xw1cwsn/clothes-savage-plate/",
+        "MP002XW1CWSN_31067980_1_v2_2x.jpg", "aw", "phr", "12"],
+
+        ["dress", "Атласное платье миди", "Pompa", "Тёмно-зелёный", 17885,
+        "xd001xw04s8l/clothes-pompa-plate/",
+        "XD001XW04S8L_33598067_1_v2_2x.jpg", "aw", "pihr", "12"],
+
+        ["dress", "Платье-футляр", "M.Reason", "Бежевый", 25990,
+        "mp002xw0g6w8/clothes-mreason-plate/",
+        "MP002XW0G6W8_28721749_1_v3.jpg", "pa", "hr", "12"],
+
+        ["dress", "Платье миди с драпировкой", "Savage", "Бежевый", 1899,
+        "mp002xw1cwso/clothes-savage-plate/",
+        "MP002XW1CWSO_31067988_1_v2_2x.jpg", "pa", "phr", "12"]
+    ];
+
+
+    // РАСШИФРОВКА ЦВЕТОТИПОВ
+
+    const seasonCodes = {
+        p: "spring",
+        s: "summer",
+        a: "autumn",
+        w: "winter"
+    };
+
+
+    // РАСШИФРОВКА ТИПОВ ФИГУРЫ
+
+    const shapeCodes = {
+        p: "pear",
+        i: "inverse",
+        h: "hour",
+        r: "rect",
+        o: "oval"
+    };
+
+
+    // ДОБАВЛЕНИЕ ТОВАРОВ
+
+    newClothes.forEach(item => {
+
+        const [
+            category,
+            name,
+            brand,
+            color,
+            price,
+            path,
+            imageFile,
+            season,
+            shape,
+            goals
+        ] = item;
+
+        const product = {
+            category,
+            name,
+            brand,
+            color,
+            price,
+
+            url: "https://www.lamoda.ru/p/" + path,
+
+            image:
+                "https://a.lmcdn.ru/img600x866/" +
+                imageFile[0] + "/" +
+                imageFile[1] + "/" +
+                imageFile,
+
+            seasons: [...season].map(
+                code => seasonCodes[code]
+            ),
+
+            shapes: [...shape].map(
+                code => shapeCodes[code]
+            ),
+
+            goals: [...goals].map(Number),
+
+            store: "Lamoda"
+        };
+
+        // Не добавляем одинаковые товары повторно
+
+        if (!PRODUCTS.some(p => p.url === product.url)) {
+            PRODUCTS.push(product);
+        }
+
+    });
+}
