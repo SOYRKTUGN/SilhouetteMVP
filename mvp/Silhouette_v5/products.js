@@ -1691,3 +1691,224 @@ for (let i = PRODUCTS.length - 1; i >= 0; i--) {
 
     });
 }
+// ДОПОЛНИТЕЛЬНАЯ КОЛЛЕКЦИЯ SILHOUETTE
+
+{
+    const newCollection = [
+
+        // РУБАШКИ И БЛУЗЫ
+
+        ["top", "Кружевная блуза-корсет", "Immodest", "Бордовый", 9600,
+            "mp002xw1rc4d/clothes-immodest-bluza/",
+            "MP002XW1RC4D_42354128_1_v5_2x.jpg",
+            ["winter"], ["hour", "rect"], [2, 3]],
+
+        ["top", "Блуза с драпировкой", "Lookbalance", "Бордовый", 6883,
+            "mp002xw1qvze/clothes-lookbalance-bluza/",
+            "MP002XW1QVZE_41309058_1_v3_2x.jpg",
+            ["winter", "autumn"], ["pear", "hour", "rect"], [1, 2]],
+
+        ["top", "Блуза с объёмными рукавами", "Calliope", "Бордовый", 2599,
+            "mp002xw1qmun/clothes-calliope-bluza/",
+            "MP002XW1QMUN_40299380_1_v2_2x.jpg",
+            ["winter", "autumn"], ["pear", "rect"], [0, 1, 2]],
+
+        ["top", "Приталенная блуза с драпировкой", "Charuel", "Коралловый", 16990,
+            "mp002xw1fp4s/clothes-charuel-bluza/",
+            "MP002XW1FP4S_26469443_1_v2_2x.jpg",
+            ["spring"], ["hour", "pear", "rect"], [1, 2]],
+
+        ["top", "Хлопковая рубашка оверсайз", "Top Collection", "Жёлтый", 4874,
+            "mp002xw1ldi6/clothes-topcollection-rubashka/",
+            "MP002XW1LDI6_33528374_1_v7_2x.jpg",
+            ["spring"], ["pear", "rect", "oval"], [0, 2, 3]],
+
+        ["top", "Рубашка прямого силуэта", "Annen", "Жёлтый", 4299,
+            "mp002xw1e0gm/clothes-annen-rubashka/",
+            "MP002XW1E0GM_33093382_1_v4_2x.jpg",
+            ["spring"], ["rect", "oval", "pear"], [0, 1, 3]],
+
+
+        // ТОПЫ И ФУТБОЛКИ
+
+        ["top", "Хлопковая футболка оверсайз", "Lalis", "Белый", 4999,
+            "mp002xw1nsdl/clothes-lalis-futbolka/",
+            "MP002XW1NSDL_37601444_1_v3_2x.jpg",
+            ["summer", "winter"], ["pear", "rect", "oval"], [0, 2, 3]],
+
+        ["top", "Футболка свободного кроя", "Befree", "Белый", 1234,
+            "mp002xw1pc2w/clothes-befree-futbolka/",
+            "MP002XW1PC2W_38973947_1_v3.jpg",
+            ["summer", "winter"], ["pear", "rect", "oval"], [0, 2, 3]],
+
+        ["top", "Базовый трикотажный топ", "Elis", "Бежевый", 2665,
+            "mp002xw1k0it/clothes-elis-top/",
+            "MP002XW1K0IT_28650490_1_v2_2x.jpg",
+            ["spring", "autumn"], ["pear", "hour", "rect"], [0, 1, 3]],
+
+        ["top", "Облегающий топ BASE", "Line by Line", "Бежевый", 8500,
+            "xd001xw01jbk/clothes-linebyline-top/",
+            "XD001XW01JBK_26815281_1_v5_2x.jpg",
+            ["spring", "autumn"], ["hour", "rect"], [0, 2, 3]],
+
+
+        // СВИТЕРЫ
+
+        ["top", "Объёмный мягкий свитер", "BRMSK", "Бордовый", 6990,
+            "mp002xw1okcf/clothes-brmsk-sviter/",
+            "MP002XW1OKCF_38060966_1_v2.jpg",
+            ["winter", "autumn"], ["pear", "rect", "oval"], [0, 2, 3]],
+
+        ["top", "Вязаный свитер с молнией", "Kivi Clothing", "Бордовый", 6900,
+            "mp002xw0ip9s/clothes-kiviclothing-sviter/",
+            "MP002XW0IP9S_25424805_1_v1.jpeg",
+            ["winter", "autumn"], ["pear", "rect", "oval"], [0, 2, 3]],
+
+
+        // БРЮКИ
+
+        ["bottom", "Классические прямые брюки", "Talia", "Коричневый", 7690,
+            "mp002xw1qqht/clothes-talia-bryuki/",
+            "MP002XW1QQHT_41932642_1_v3_2x.jpg",
+            ["autumn"], ["pear", "inverse", "hour", "rect", "oval"], [0, 1, 3]],
+
+        ["bottom", "Широкие костюмные брюки", "Леди Каприз", "Коричневый", 7900,
+            "mp002xw1qrhw/clothes-ledikapriz-bryuki/",
+            "MP002XW1QRHW_40423918_1_v5_2x.jpg",
+            ["autumn"], ["pear", "inverse", "hour", "rect", "oval"], [0, 1, 3]],
+
+        ["bottom", "Прямые брюки со стрелками", "Charuel", "Коричневый", 19990,
+            "mp002xw0imgy/clothes-charuel-bryuki/",
+            "MP002XW0IMGY_25363582_1_v1_2x.jpeg",
+            ["autumn"], ["pear", "hour", "rect", "oval", "inverse"], [0, 1, 3]],
+
+
+        // ДЖИНСЫ
+
+        ["bottom", "Прямые джинсы-трубы", "Jeandia", "Серо-графитовый", 7900,
+            "mp002xw1pfql/clothes-jeandia-dzhinsy/",
+            "MP002XW1PFQL_41949419_1_v1_2x.jpg",
+            ["summer", "winter"], ["pear", "inverse", "hour", "rect", "oval"], [0, 2, 3]],
+
+        ["bottom", "Широкие серые джинсы", "Sandrine", "Серый", 7499,
+            "mp002xw1onab/clothes-sandrine-dzhinsy/",
+            "MP002XW1ONAB_38122430_1_v5_2x.jpg",
+            ["summer", "winter"], ["pear", "inverse", "hour", "rect"], [0, 2, 3]],
+
+
+        // ЮБКИ
+
+        ["bottom", "Юбка миди со складками", "Top Top", "Серый", 3203,
+            "mp002xw1767e/clothes-toptop-yubka/",
+            "MP002XW1767E_23980698_1_v2_2x.jpeg",
+            ["summer", "winter"], ["inverse", "hour", "rect", "pear"], [0, 1, 2, 3]],
+
+        ["bottom", "Длинная юбка А-силуэта", "VILATTE", "Серый", 6599,
+            "mp002xw1qjvx/clothes-vilatte-yubka/",
+            "MP002XW1QJVX_40501910_1_v1_2x.jpg",
+            ["summer", "winter"], ["inverse", "pear", "hour", "rect"], [0, 1, 2, 3]],
+
+        ["bottom", "Атласная юбка макси", "Ihomelux", "Бежевый", 4160,
+            "mp002xw17d8w/clothes-ihomelux-yubka/",
+            "MP002XW17D8W_24202797_1_v7_2x.jpg",
+            ["spring", "autumn"], ["inverse", "hour", "rect"], [1, 2, 3]],
+
+        ["bottom", "Юбка макси А-силуэта", "Elis", "Бежевый", 6469,
+            "mp002xw1eojj/clothes-elis-yubka/",
+            "MP002XW1EOJJ_32112641_1_v2_2x.jpg",
+            ["spring", "autumn"], ["inverse", "pear", "hour", "rect"], [1, 2, 3]],
+
+
+        // ЖАКЕТЫ
+
+        ["jacket", "Жакет с поясом", "Calliope", "Синий", 4999,
+            "mp002xw1nocw/clothes-calliope-zhaket/",
+            "MP002XW1NOCW_37549182_1_v2.jpg",
+            ["summer", "winter"], ["hour", "rect"], [0, 1, 2]],
+
+        ["jacket", "Двубортный блейзер", "Calliope", "Синий", 5999,
+            "mp002xw1ns04/clothes-calliope-zhaket/",
+            "MP002XW1NS04_38236059_1_v2_2x.jpg",
+            ["summer", "winter"], ["pear", "rect"], [0, 1, 3]],
+
+        ["jacket", "Укороченный приталенный жакет", "Lime", "Бежевый", 5999,
+            "mp002xw1r1wv/clothes-lime-zhaket/",
+            "MP002XW1R1WV_42145039_1_v1_2x.jpg",
+            ["spring", "autumn"], ["pear", "hour", "rect"], [1, 2]],
+
+        ["jacket", "Приталенный льняной жакет", "Mankato", "Светло-бежевый", 14094,
+            "xd001xw02n5f/clothes-mankato-zhaket/",
+            "XD001XW02N5F_28270227_1_v2_2x.jpg",
+            ["spring", "autumn"], ["pear", "hour", "rect"], [0, 1, 3]],
+
+
+        // ПЛАТЬЯ
+
+        ["dress", "Трикотажное платье с V-вырезом", "Govorili", "Голубой", 1490,
+            "mp002xw1kqvl/clothes-govorili-plate/",
+            "MP002XW1KQVL_33096809_1_v2_2x.jpg",
+            ["summer", "spring"], ["hour", "rect"], [2, 3]],
+
+        ["dress", "Приталенное платье миди", "Emka", "Голубой", 17990,
+            "mp002xw12xxq/clothes-emka-plate/",
+            "MP002XW12XXQ_26281102_1_v3_2x.jpg",
+            ["summer", "spring"], ["hour", "pear", "rect"], [1, 2, 3]],
+
+        ["dress", "Приталенное платье Лавиния", "Mooggi", "Розовый", 10000,
+            "mp002xw1e1yc/clothes-mooggi-plate/",
+            "MP002XW1E1YC_31776782_1_v4_2x.jpg",
+            ["summer"], ["hour", "pear", "rect"], [2]]
+
+    ];
+
+
+    // ДОБАВЛЕНИЕ НОВЫХ ПОЗИЦИЙ В КАТАЛОГ
+
+    newCollection.forEach(item => {
+
+        const [
+            category,
+            name,
+            brand,
+            color,
+            price,
+            link,
+            photo,
+            seasons,
+            shapes,
+            goals
+        ] = item;
+
+        const product = {
+            category: category,
+            name: name,
+            brand: brand,
+            color: color,
+            price: price,
+
+            url: "https://www.lamoda.ru/p/" + link,
+
+            image:
+                "https://a.lmcdn.ru/img600x866/" +
+                photo[0] + "/" +
+                photo[1] + "/" +
+                photo,
+
+            seasons: seasons,
+            shapes: shapes,
+            goals: goals,
+            store: "Lamoda"
+        };
+
+        // Проверка на дубликаты
+
+        if (!PRODUCTS.some(p =>
+            p.url.replace(/\/+$/, "").toLowerCase() ===
+            product.url.replace(/\/+$/, "").toLowerCase()
+        )) {
+            PRODUCTS.push(product);
+        }
+
+    });
+
+}
